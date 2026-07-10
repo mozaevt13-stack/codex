@@ -1,0 +1,13 @@
+{
+  "dry_run": true,
+  "startup_delay_seconds": 3,
+  "interval_seconds": 1.5,
+  "random_jitter_seconds": 0.2,
+  "cycles": 10,
+  "duration_seconds": null,
+  "move_duration_seconds": 0.1,
+  "points": [
+    { "x": 500, "y": 420, "button": "left", "clicks": 1 },
+    { "x": 760, "y": 420, "button": "left", "clicks": 1 }
+  ]
+}
